@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>House Price Predictor</title>
+
+    <style>
+
+        body {
+            font-family: Arial;
+            background-color: #f4f4f4;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        .container {
+            width: 400px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+        }
+
+        input {
+            width: 90%;
+            padding: 10px;
+            margin: 10px;
+        }
+
+        button {
+            padding: 10px 20px;
+            background: blue;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        h2 {
+            color: green;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>House Price Prediction</h1>
+
+        <form action="/predict" method="POST">
+
+            <input type="number" name="area" placeholder="Area" required>
+
+            <input type="number" name="bedrooms" placeholder="Bedrooms" required>
+
+            <input type="number" name="age" placeholder="Age" required>
+
+            <button type="submit">Predict</button>
+
+        </form>
+
+        <h2>
+            {{ prediction_text }}
+        </h2>
+
+    </div>
+
+</body>
+
+</html>
